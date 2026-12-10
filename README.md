@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # KeyCheck — Password Strength UI
 
 Standalone password-strength prototype for the CREARE MIND Frontend Development assessment.
@@ -50,3 +51,7 @@ The input is held only in React state while the page is open. It is not persiste
 - [x] Responsive and keyboard-operable controls
 - [x] Automated unit and component tests
 - [x] No real company integration
+=======
+# password-strength-ui
+A reusable password strength checker built with React and TypeScript.
+>>>>>>> ac7b4a79bccbbb66ddeee5f820d5b17d8bc9bfff
