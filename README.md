@@ -3,6 +3,9 @@
 
 A reusable password strength checker built with React and TypeScript for the CREARE MIND Frontend Development Assessment.
 
+## Live Demo
+https://password-strength-ui.vercel.app/
+
 ## Features
 - Live password validation.
 - Rule-by-rule feedback.
