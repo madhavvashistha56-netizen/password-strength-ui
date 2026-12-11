@@ -1,13 +1,14 @@
+
 # KeyCheck — Password Strength UI
 
-A reusable password-strength checker built with React and TypeScript for the CREARE MIND Frontend Development Assessment.
+A reusable password strength checker built with React and TypeScript for the CREARE MIND Frontend Development Assessment.
 
 ## Features
-- Live password rule validation and strength meter.
+- Live password validation.
+- Rule-by-rule feedback.
 - Two selectable password rule datasets.
-- Show/hide password control.
-- Empty, partial and success states.
-- Responsive and accessible interface.
+- Show/hide password functionality.
+- Responsive and accessible UI.
 - Password is not stored or transmitted.
 
 ## Tech Stack
@@ -18,10 +19,22 @@ A reusable password-strength checker built with React and TypeScript for the CRE
 - Vitest
 - React Testing Library
 
-## Run Locally
-
-Requires Node.js 18+.
+## Installation
 
 ```bash
 npm install
 npm run dev
+```
+
+## Testing
+
+```bash
+npm test
+npm run build
+```
+
+## Privacy
+Password input remains in temporary React component state. No backend or API is used.
+
+## Limitation
+Strength is calculated using rule completion, not cryptographic entropy. This is a frontend prototype, not a complete authentication system.
