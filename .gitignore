@@ -3,4 +3,9 @@ node_modules/
 dist/
 .env
 .DS_Store
-"@ | Set-Content .gitignore
+"@ | Set-Content .gitignorenode_modules/
+dist/
+.env
+*.tsbuildinfo
+build-error.txt
+vite.config.ts.timestamp-*.mjs
